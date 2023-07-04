@@ -2,7 +2,7 @@ Bagpipes have long been associated with the rich cultural heritage of Scotland. 
 
 The _**[bagpiper uniform](https://scottishkiltshop.com/collections/bagpiper-outfit)**_ is a distinctive and iconic ensemble worn by bagpipers, symbolizing the rich cultural heritage and tradition of Scotland. This unique attire is composed of various elements that come together to create a visually captivating and meaningful outfit. At the heart of the bagpiper uniform is the kilt, a symbol of Scottish identity and clan affiliation. The jacket and waistcoat exude elegance and formality, while the sporran adds both functionality and aesthetic appeal. Traditional Scottish footwear known as ghillie brogues complete the ensemble, along with the belt and buckle, which provide the finishing touches. Adorned with accessories like shoulder cords, plaid brooches, and kilt pins, the bagpiper uniform becomes a personalized representation of bagpiping tradition. Crafted with meticulous attention to detail and high-quality materials, each uniform showcases the skill and craftsmanship of artisans. Whether seen at traditional events or modern celebrations, the bagpiper uniform stands as a symbol of pride, heritage, and the captivating blend of tradition and style.
 
-![bagpiper uniform](https://lh6.googleusercontent.com/S_cMHJ2-IhML0HauZQBLnMdEHS7lm3Ol9t1hKjgKDnR5OhxRDpokUVtPO63xr82oTh70iClGB29QfArr1MDL4xbzOa50Cbz6oLw-W3H-wdkidektW1SYg0wixbTrHWDSmVi0UjHADcc0USjCnT1yI-Q)
+[![bagpiper uniform](https://lh6.googleusercontent.com/S_cMHJ2-IhML0HauZQBLnMdEHS7lm3Ol9t1hKjgKDnR5OhxRDpokUVtPO63xr82oTh70iClGB29QfArr1MDL4xbzOa50Cbz6oLw-W3H-wdkidektW1SYg0wixbTrHWDSmVi0UjHADcc0USjCnT1yI-Q)](https://scottishkiltshop.com/collections/bagpiper-outfit)
 
 ## Historical Background of the Bagpiper Uniform
 
