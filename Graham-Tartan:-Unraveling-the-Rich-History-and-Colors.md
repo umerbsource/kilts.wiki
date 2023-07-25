@@ -25,7 +25,7 @@ The emblem of Clan Graham, featuring a falcon preying on a stork, holds profound
 Graham Tartan has evolved over the years, with various patterns and color combinations coming to light. Each variation echoes different aspects of the clan's legacy and heritage, making each tartan design a treasure trove of history and symbolism.
 
 ## Scottish Kilt Shop: Your Tartan Haven
-For those passionate about tartan and seeking the perfect Graham Tartan kilt, the Scottish Kilt Shop is a haven of authentic Scottish attire. Offering an extensive collection of [_**outlander tartan**_](https://scottishkiltshop.com/products/fraser-outlander-tartan), including Graham Tartan, you can explore a diverse range of high-quality kilts and accessories. Their products are crafted using traditional techniques, providing a perfect fit for a true Scottish experience.
+For those passionate about tartan and seeking the perfect Graham Tartan kilt, the Scottish Kilt Shop is a haven of authentic Scottish attire. Offering an extensive collection of [_**tartan plaid fabrics**_](https://scottishkiltshop.com/products/fraser-outlander-tartan), including Graham Tartan, you can explore a diverse range of high-quality kilts and accessories. Their products are crafted using traditional techniques, providing a perfect fit for a true Scottish experience.
 
 ## The Distinctive Red Graham of Montrose Tartan
 Among the captivating variations of Graham Tartan, the red Graham of Montrose Tartan stands out as one of the most beloved. With its bold stripes of green and black, delicate yellow lines, and smaller stripes of red and blue, this tartan is a remarkable tribute to the clan's history and bravery.
